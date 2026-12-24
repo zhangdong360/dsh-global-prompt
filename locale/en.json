@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Global prompt",
+    "description": "Adds your own instructions to the system prompt of every session, including subagents. Open Settings → Global prompt, or Plugins → Global prompt → Configure, to write, enable, or clear it. Text is saved in the profile configuration and takes effect from the next model step; turning it off or clearing the text withdraws the instructions. The text is sent to your model provider with model requests, so do not put secrets in it."
+  }
+}
