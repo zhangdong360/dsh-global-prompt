@@ -1,6 +1,6 @@
 {
   "name": "dsh-global-prompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "设置全局提示词：把自定义指令加入所有会话的系统提示词，并在「设置 → 全局提示词」中编辑。",
   "license": "SEE LICENSE IN LICENSE",
@@ -26,7 +26,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict'
 import { pathToFileURL } from 'node:url'
 import path from 'node:path'
+import { readFile } from 'node:fs/promises'
+
+// Regression: version and engine declaration match the DSH release this plugin targets.
+const pkgJson = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'))
+assert.equal(pkgJson.engines.dsh, '^0.4.0-rc.1', 'engines.dsh declares ^0.4.0-rc.1')
+assert.equal(pkgJson.version, '1.0.1', 'plugin version is 1.0.1')
+console.log('package.json: engines.dsh=^0.4.0-rc.1, version=1.0.1 OK')
 
 const pluginUrl = new URL('../index.js', import.meta.url).href
 const mod = await import(pluginUrl)
